@@ -1,0 +1,7 @@
+/home/rafael-reyes/Projects/sam_ros2_benchmark/ros2_ws/build/benchmark_interfaces/rosidl_adapter/benchmark_interfaces:msg/SegmentationPrompt.idl
+/home/rafael-reyes/Projects/sam_ros2_benchmark/ros2_ws/build/benchmark_interfaces/rosidl_adapter/benchmark_interfaces:msg/BenchmarkInput.idl
+/home/rafael-reyes/Projects/sam_ros2_benchmark/ros2_ws/build/benchmark_interfaces/rosidl_adapter/benchmark_interfaces:msg/MaskPrediction.idl
+/home/rafael-reyes/Projects/sam_ros2_benchmark/ros2_ws/build/benchmark_interfaces/rosidl_adapter/benchmark_interfaces:msg/SegmentationResult.idl
+/home/rafael-reyes/Projects/sam_ros2_benchmark/ros2_ws/build/benchmark_interfaces/rosidl_adapter/benchmark_interfaces:msg/FrameDone.idl
+/home/rafael-reyes/Projects/sam_ros2_benchmark/ros2_ws/build/benchmark_interfaces/rosidl_adapter/benchmark_interfaces:msg/FrameMetrics.idl
+/home/rafael-reyes/Projects/sam_ros2_benchmark/ros2_ws/build/benchmark_interfaces/rosidl_adapter/benchmark_interfaces:msg/BenchmarkStatus.idl

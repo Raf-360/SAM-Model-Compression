@@ -1,0 +1,14 @@
+msg/BenchmarkInput.idl
+msg/BenchmarkInput.msg
+msg/BenchmarkStatus.idl
+msg/BenchmarkStatus.msg
+msg/FrameDone.idl
+msg/FrameDone.msg
+msg/FrameMetrics.idl
+msg/FrameMetrics.msg
+msg/MaskPrediction.idl
+msg/MaskPrediction.msg
+msg/SegmentationPrompt.idl
+msg/SegmentationPrompt.msg
+msg/SegmentationResult.idl
+msg/SegmentationResult.msg

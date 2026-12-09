@@ -1,0 +1,37 @@
+# --- paste into Rum Runner's configs/ ---------------------------------------
+# Set model.name to sam-vit-t-distilled and model.variant to 'distilled'.
+#
+# The bytes are already in the shared asset cache at:
+#   /home/valle/.cache/rum-runner/assets/sam-vit-t-distilled/sam_vit_t_distilled_from_vit_b.pth
+# with a matching .sha256 sidecar, so Rum Runner finds them verified and never
+# fetches the url below.
+#
+# The url is deliberately not fetchable. A distilled checkpoint has no canonical download,
+# and a placeholder that *could* be fetched would risk pulling down something that is not
+# this file. If the bytes go missing, the right outcome is a loud failure, not a download.
+# Its last path segment is not decoration: Rum Runner names the cached file after it, so it
+# must be the checkpoint's filename or the verified copy that --install placed is not found.
+
+models:
+  sam-vit-t-distilled:
+    entrypoint: rum_runner.models.distilled:DistilledSamWrapper
+    checkpoint: sam-vit-t-distilled
+    supported_backends: [cuda, cpu, mps]
+    params:
+      image_size: 1024
+      student_arch: vit_t
+      student_params:
+        depth: 12
+        embed_dim: 192
+        global_attn_indexes: [2, 5, 8, 11]
+        num_heads: 3
+
+assets:
+  sam-vit-t-distilled:
+    kind: file
+    url: local://rum-runner-trainer/vitb-to-vitt-20261120T204802Z/sam_vit_t_distilled_from_vit_b.pth
+    sha256: f49dc10ac1ef2d5d349d6c27b28aab3c61c0dac1ec92e72bebc74aa7ef278685
+
+# distilled from vit_b (sam-vit-b-01ec64)
+# student encoder parameters: 7005120
+# best relative L2 at export: 0.2071070740930736

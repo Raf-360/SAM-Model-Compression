@@ -1,0 +1,12 @@
+{
+  "package_name": "benchmark_interfaces",
+  "non_idl_tuples": [
+    "/home/rafael-reyes/Projects/sam_ros2_benchmark/ros2_ws/src/benchmark_interfaces:msg/SegmentationPrompt.msg",
+    "/home/rafael-reyes/Projects/sam_ros2_benchmark/ros2_ws/src/benchmark_interfaces:msg/BenchmarkInput.msg",
+    "/home/rafael-reyes/Projects/sam_ros2_benchmark/ros2_ws/src/benchmark_interfaces:msg/MaskPrediction.msg",
+    "/home/rafael-reyes/Projects/sam_ros2_benchmark/ros2_ws/src/benchmark_interfaces:msg/SegmentationResult.msg",
+    "/home/rafael-reyes/Projects/sam_ros2_benchmark/ros2_ws/src/benchmark_interfaces:msg/FrameDone.msg",
+    "/home/rafael-reyes/Projects/sam_ros2_benchmark/ros2_ws/src/benchmark_interfaces:msg/FrameMetrics.msg",
+    "/home/rafael-reyes/Projects/sam_ros2_benchmark/ros2_ws/src/benchmark_interfaces:msg/BenchmarkStatus.msg"
+  ]
+}

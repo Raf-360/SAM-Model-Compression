@@ -1,0 +1,55 @@
+{
+  "file": "sam_vit_t_distilled_from_vit_b.pth",
+  "sha256": "f49dc10ac1ef2d5d349d6c27b28aab3c61c0dac1ec92e72bebc74aa7ef278685",
+  "size_bytes": 44389106,
+  "exported_utc": "2026-11-21T05:51:38Z",
+  "tensor_count": 314,
+  "encoder_parameters": 7005120,
+  "run": "vitb-to-vitt-20261120T204802Z",
+  "source_checkpoint": "best.pt",
+  "step": 40000,
+  "metrics": {
+    "mse": 0.0010379307914263336,
+    "rmse": 0.03210725117232264,
+    "relative_l2": 0.2071070740930736,
+    "cosine_flat": 0.9777629757300019,
+    "cosine_spatial": 0.9775027856230736,
+    "target_rms": 0.15393495559692383,
+    "loss": 0.0103793079033494
+  },
+  "student": {
+    "arch": "vit_t",
+    "parameters": 7005120,
+    "parameters_millions": 7.01,
+    "trainable": 7005120,
+    "fp32_mib": 26.7,
+    "depth": 12,
+    "embed_dim": 192,
+    "global_attn_indexes": [
+      2,
+      5,
+      8,
+      11
+    ],
+    "num_heads": 3
+  },
+  "teacher": {
+    "model_type": "vit_b",
+    "checkpoint_asset": "sam-vit-b-01ec64",
+    "checkpoint_sha256": "ec2df62732614e57411cdcf32a23ffdf28910380d03139ee0f4fcbe91eb8c912",
+    "precision": "float32",
+    "mode": "cache"
+  },
+  "data": {
+    "asset": "coco-train2017-images",
+    "image_root": "coco/train2017/train2017",
+    "selected": 10000,
+    "train": 9744,
+    "val": 256
+  },
+  "hardware_id": "fda5d802fd3f507d",
+  "config_layers": {
+    "default.yaml": "e4bdda88592615575888fda899664708fa4f1ff253e8c452c0a3ec40cd6433e3",
+    "vitb-to-vitt.yaml": "fc78a481a8f5ab894fda06004907d529be0721bd50246781668d98c041c72a90"
+  }
+}

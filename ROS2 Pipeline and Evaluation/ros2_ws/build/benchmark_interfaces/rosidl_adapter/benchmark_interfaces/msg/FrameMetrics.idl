@@ -1,0 +1,64 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from benchmark_interfaces/msg/FrameMetrics.msg
+// generated code does not contain a copyright notice
+
+
+module benchmark_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "Experiment identification")
+    struct FrameMetrics {
+      string run_id;
+
+      string model_name;
+
+      @verbatim (language="comment", text=
+        "Frame identification")
+      uint64 sequence_id;
+
+      uint64 image_id;
+
+      @verbatim (language="comment", text=
+        "Pipeline timestamps")
+      uint64 t0_ns;
+
+      uint64 t1_ns;
+
+      uint64 t2_ns;
+
+      uint64 t3_ns;
+
+      uint64 t4_ns;
+
+      @verbatim (language="comment", text=
+        "Model latency")
+      double encoder_ms;
+
+      double decoder_total_ms;
+
+      @verbatim (language="comment", text=
+        "ROS 2 latency")
+      double input_latency_ms;
+
+      double inference_latency_ms;
+
+      double output_latency_ms;
+
+      double end_to_end_latency_ms;
+
+      double evaluation_latency_ms;
+
+      @verbatim (language="comment", text=
+        "Prediction counts")
+      uint32 expected_prompts;
+
+      uint32 successful_prompts;
+
+      uint32 failed_prompts;
+
+      @verbatim (language="comment", text=
+        "Frame outcome")
+      string status;
+    };
+  };
+};

@@ -1,0 +1,58 @@
+
+# Backup files
+*.bak
+*.backup
+*.resource_backup
+*.before_bf16
+
+# Generated segmentation outputs
+masks/
+predicted_masks/
+ground_truth_masks/
+overlays/
+*.npy
+*.npz
+
+# Model weights and binaries
+*.onnx
+*.onnx.data
+*.pth
+*.pt
+*.safetensors
+*.ckpt
+*.engine
+
+# Python environments
+.venv*/
+__pycache__/
+*.pyc
+
+# ROS2 generated directories
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# Python testing and packaging
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Datasets
+datasets/
+data/
+val2017/
+train2017/
+
+# Runtime logs
+logs/
+*.log
+
+# Credentials
+.env
+.env.*
+*.pem
+
+# Editor files
+.vscode/
+.idea/

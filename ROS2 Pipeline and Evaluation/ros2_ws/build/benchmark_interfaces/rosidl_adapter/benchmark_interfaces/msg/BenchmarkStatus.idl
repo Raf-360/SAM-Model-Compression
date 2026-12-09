@@ -1,0 +1,34 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from benchmark_interfaces/msg/BenchmarkStatus.msg
+// generated code does not contain a copyright notice
+
+
+module benchmark_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "Experiment identification")
+    struct BenchmarkStatus {
+      string run_id;
+
+      string model_name;
+
+      @verbatim (language="comment", text=
+        "Node or component reporting status")
+      string component;
+
+      @verbatim (language="comment", text=
+        "Experiment state")
+      string state;
+
+      string message;
+
+      @verbatim (language="comment", text=
+        "Experiment progress")
+      uint32 total_frames;
+
+      uint32 completed_frames;
+
+      uint32 failed_frames;
+    };
+  };
+};

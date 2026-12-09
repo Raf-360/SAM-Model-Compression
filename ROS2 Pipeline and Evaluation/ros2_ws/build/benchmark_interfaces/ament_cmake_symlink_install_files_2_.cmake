@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_files("/home/rafael-reyes/Projects/sam_ros2_benchmark/ros2_ws/src/benchmark_interfaces" FILES "/home/rafael-reyes/Projects/sam_ros2_benchmark/ros2_ws/build/benchmark_interfaces/rosidl_generator_type_description/benchmark_interfaces/msg/BenchmarkInput.json" "DESTINATION" "share/benchmark_interfaces/msg")

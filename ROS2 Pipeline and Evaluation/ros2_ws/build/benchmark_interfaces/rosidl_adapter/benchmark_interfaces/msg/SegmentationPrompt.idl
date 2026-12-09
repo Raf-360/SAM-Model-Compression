@@ -1,0 +1,31 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from benchmark_interfaces/msg/SegmentationPrompt.msg
+// generated code does not contain a copyright notice
+
+
+module benchmark_interfaces {
+  module msg {
+    typedef float float__4[4];
+    @verbatim (language="comment", text=
+      "Object identification")
+    struct SegmentationPrompt {
+      uint64 annotation_id;
+
+      uint32 category_id;
+
+      @verbatim (language="comment", text=
+        "Prompt type: box or point")
+      string prompt_type;
+
+      @verbatim (language="comment", text=
+        "Bounding box in XYXY format")
+      float__4 box_xyxy;
+
+      @verbatim (language="comment", text=
+        "Flattened point coordinates")
+      sequence<float> point_coords;
+
+      sequence<int32> point_labels;
+    };
+  };
+};

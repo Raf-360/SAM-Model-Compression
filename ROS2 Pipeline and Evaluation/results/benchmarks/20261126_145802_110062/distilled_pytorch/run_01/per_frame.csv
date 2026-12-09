@@ -1,0 +1,3 @@
+model,sequence_id,image_id,encoder_ms,expected_prompts,successful_prompts,failed_prompts,frame_ms,status,inference_ms
+distilled_pytorch,0,161978,2973.1939769990277,38,38,0,9680.742184998962,success,8420.686527002545
+distilled_pytorch,1,216296,2919.8025170007895,8,8,0,4580.411453000124,success,4340.331627998239

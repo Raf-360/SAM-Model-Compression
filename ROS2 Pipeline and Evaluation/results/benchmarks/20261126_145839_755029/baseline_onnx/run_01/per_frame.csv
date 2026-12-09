@@ -1,0 +1,3 @@
+model,sequence_id,image_id,encoder_ms,expected_prompts,successful_prompts,failed_prompts,frame_ms,status,inference_ms
+baseline_onnx,0,161978,12271.578376999969,38,38,0,18300.449279999157,success,16943.911058013327
+baseline_onnx,1,216296,11069.507315998635,8,8,0,12934.63771900133,success,12574.164732995996

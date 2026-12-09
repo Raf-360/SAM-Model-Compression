@@ -1,0 +1,2 @@
+run_id,model,sequence_id,image_id,expected_prompts,t0_ns,t1_ns,t2_ns,t3_ns,t4_ns,t5_ns,input_latency_ms,inference_latency_ms,output_latency_ms,end_to_end_latency_ms,evaluation_latency_ms,evaluated_end_to_end_ms,acknowledgment_latency_ms,sequential_cycle_ms
+20261129_194317_075853_distilled_pytorch_01_94ca8cab,distilled_pytorch,0,161978,38,3470321210710,3470334471366,3470531721964,3470593082704,3470773698551,3470774114154,13.260656,197.250598,61.36074,271.871994,180.615847,452.487841,0.415603,452.903444

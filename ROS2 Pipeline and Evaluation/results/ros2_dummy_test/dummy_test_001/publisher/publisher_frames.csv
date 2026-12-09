@@ -1,0 +1,3 @@
+run_id,model,sequence_id,image_id,width,height,expected_prompts,preparation_ms,t0_ns,t4_ns,t5_ns,sequential_cycle_ms,acknowledgment_latency_ms,successful_prompts,failed_prompts,status,error_message
+dummy_test_001,dummy,0,161978,640,433,38,28.661863,35718638595340,35719467340200,35719468480983,829.885643,1.140783,38,0,success,
+dummy_test_001,dummy,1,216296,640,427,8,8.011997,35719517967716,35719700340295,35719701402559,183.434843,1.062264,8,0,success,

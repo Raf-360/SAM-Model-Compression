@@ -1,0 +1,1 @@
+/home/rafael-reyes/Projects/sam_ros2_benchmark/ros2_ws/src/benchmark_interfaces/msg/SegmentationResult.msg

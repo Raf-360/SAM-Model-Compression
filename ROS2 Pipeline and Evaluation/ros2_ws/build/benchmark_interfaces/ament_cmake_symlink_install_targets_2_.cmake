@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/rafael-reyes/Projects/sam_ros2_benchmark/ros2_ws/build/benchmark_interfaces/rosidl_generator_py/benchmark_interfaces/benchmark_interfaces_s__rosidl_typesupport_c.so" "TARGETS" "benchmark_interfaces_s__rosidl_typesupport_c" "DESTINATION" "lib/python3.14/site-packages/benchmark_interfaces")

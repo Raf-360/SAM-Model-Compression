@@ -1,0 +1,39 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from benchmark_interfaces/msg/MaskPrediction.msg
+// generated code does not contain a copyright notice
+
+#include "sensor_msgs/msg/Image.idl"
+
+module benchmark_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "Object identification")
+    struct MaskPrediction {
+      uint64 annotation_id;
+
+      uint32 category_id;
+
+      string prompt_type;
+
+      @verbatim (language="comment", text=
+        "Prediction status")
+      boolean success;
+
+      string error_message;
+
+      @verbatim (language="comment", text=
+        "Prediction selection")
+      float confidence;
+
+      int32 selected_candidate;
+
+      @verbatim (language="comment", text=
+        "Prompt processing latency")
+      double decoder_ms;
+
+      @verbatim (language="comment", text=
+        "Binary segmentation mask")
+      sensor_msgs::msg::Image mask;
+    };
+  };
+};

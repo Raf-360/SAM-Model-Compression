@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_files("/home/rafael-reyes/Projects/sam_ros2_benchmark/ros2_ws/src/benchmark_interfaces" FILES "/opt/ros/lyrical/share/ament_cmake_core/cmake/environment_hooks/environment/path.sh" "DESTINATION" "share/benchmark_interfaces/environment")

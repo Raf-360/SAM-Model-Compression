@@ -1,0 +1,48 @@
+models:
+  baseline_pytorch:
+    enabled: true
+    architecture: vit_b
+    variant: baseline
+    backend: torch
+    precision: float32
+    bundle: models/baseline/export
+  baseline_onnx:
+    enabled: true
+    architecture: vit_b
+    variant: baseline
+    backend: onnx
+    precision: float32
+    bundle: models/baseline/export
+  distilled_pytorch:
+    enabled: true
+    architecture: vit_t
+    variant: distilled
+    backend: distilled
+    precision: float32
+    checkpoint: models/distilled/export/sam_vit_t_distilled_from_vit_b.pth
+    config: models/distilled/export/rum-runner.yaml
+  large_pytorch:
+    enabled: false
+    architecture: vit_l
+    variant: baseline
+  huge_pytorch:
+    enabled: false
+    architecture: vit_h
+    variant: baseline
+  quantized:
+    enabled: false
+    variant: quantized
+  quantized_then_distilled:
+    enabled: false
+    variant: quantized_then_distilled
+  distilled_then_quantized:
+    enabled: false
+    variant: distilled_then_quantized
+  quantized_onnx:
+    enabled: true
+    architecture: vit_b
+    variant: quantized
+    backend: onnx
+    precision: bfloat16
+    cast_scope: image_encoder_trunk
+    bundle: models/quantized_onnx/export

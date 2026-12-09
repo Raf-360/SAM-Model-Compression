@@ -1,0 +1,40 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from benchmark_interfaces/msg/FrameDone.msg
+// generated code does not contain a copyright notice
+
+
+module benchmark_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "Experiment identification")
+    struct FrameDone {
+      string run_id;
+
+      string model_name;
+
+      @verbatim (language="comment", text=
+        "Frame identification")
+      uint64 sequence_id;
+
+      uint64 image_id;
+
+      @verbatim (language="comment", text=
+        "Terminal frame outcome")
+      string status;
+
+      string error_message;
+
+      @verbatim (language="comment", text=
+        "Prediction counts")
+      uint32 expected_prompts;
+
+      uint32 successful_prompts;
+
+      uint32 failed_prompts;
+
+      @verbatim (language="comment", text=
+        "Evaluation completion timestamp")
+      uint64 t4_ns;
+    };
+  };
+};

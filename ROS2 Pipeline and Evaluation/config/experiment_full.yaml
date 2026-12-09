@@ -1,0 +1,159 @@
+experiment:
+  name: sam_ros2_full_benchmark
+  mode: sequential
+  seed: 42
+  repetitions: 3
+models:
+  config: config/models.yaml
+  selected:
+  - baseline_pytorch
+  - baseline_onnx
+  - distilled_pytorch
+dataset:
+  format: coco
+  image_directory: datasets/coco/val2017
+  annotation_file: datasets/coco/annotations/instances_val2017.json
+  manifest: manifests/coco_full_manifest.json
+  max_images: 5000
+  shuffle: true
+  include_crowd: false
+  min_mask_area: 100
+prompts:
+  types:
+  - box
+  - point
+  multimask: true
+  selection: highest_confidence
+execution:
+  device: cuda
+  warmup_iterations: 5
+  max_in_flight_frames: 1
+  startup_timeout_sec: 600
+  frame_timeout_sec: 120
+ros2:
+  qos:
+    reliability: reliable
+    durability: volatile
+    history: keep_last
+    depth: 1
+  topics:
+    input: /benchmark/input
+    predictions: /sam/predictions
+    frame_done: /benchmark/frame_done
+    status: /benchmark/status
+    metrics: /benchmark/metrics
+    original_image: /camera/image_raw
+    overlay: /sam/overlay
+evaluation:
+  iou: true
+  dice: true
+  precision: true
+  recall: true
+  boundary_iou: true
+  map: true
+  map_50: true
+  map_75: true
+  map_50_95: true
+  success_50: true
+  success_75: true
+  worst_case_accuracy: true
+performance:
+  encoder_latency: true
+  decoder_latency: true
+  inference_latency: true
+  evaluation_latency: true
+  frame_latency: true
+  input_communication_latency: true
+  output_communication_latency: true
+  end_to_end_latency: true
+  acknowledgment_latency: true
+  sequential_cycle_latency: true
+  statistics:
+    mean: true
+    median: true
+    standard_deviation: true
+    coefficient_of_variation: true
+    minimum: true
+    maximum: true
+    percentiles:
+    - 50
+    - 90
+    - 95
+    - 99
+    - 99.9
+  tail_analysis:
+    enabled: true
+    percentages:
+    - 1
+    - 5
+    save_worst_frames: false
+    save_worst_predictions: false
+    save_worst_accuracy: false
+  deadlines:
+    enabled: false
+    frame_deadline_ms: 1000
+    inference_deadline_ms: 500
+  resources:
+    enabled: true
+    sampling_interval_sec: 0.1
+    cpu_usage: true
+    cpu_frequency: true
+    cpu_temperature: true
+    memory_usage: true
+    peak_memory: true
+    gpu_usage: true
+    gpu_memory: true
+    gpu_temperature: true
+    gpu_power: true
+  throughput: true
+  failed_frames: true
+  failed_predictions: true
+metadata:
+  enabled: true
+  hardware:
+    cpu: true
+    gpu: true
+    ram: true
+    storage: true
+    motherboard: true
+    architecture: true
+    power_profile: true
+  software:
+    operating_system: true
+    linux_kernel: true
+    python: true
+    python_packages: true
+    ros2: true
+    ros2_packages: true
+    rmw_implementation: true
+    pytorch: true
+    torchvision: true
+    onnxruntime: true
+    cuda: true
+    cudnn: true
+    gpu_driver: true
+  experiment:
+    git_commit: true
+    git_status: true
+    model_checksums: true
+    source_checksums: true
+    dataset_checksums: true
+    manifest_checksum: true
+    configuration_snapshot: true
+    timestamp: true
+visualization:
+  enabled: false
+  rviz: false
+output:
+  directory: results/full_benchmark
+  save_masks: false
+  save_overlays: false
+  save_csv: true
+  save_json: true
+  save_system_metadata: true
+  save_model_metadata: true
+  save_experiment_metadata: true
+  save_manifest_snapshot: true
+  save_configuration_snapshot: true
+  save_worst_cases: false
+  save_resource_samples: true

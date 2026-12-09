@@ -1,0 +1,5 @@
+source;share/benchmark_interfaces/local_setup.bash
+source;share/benchmark_interfaces/local_setup.dsv
+source;share/benchmark_interfaces/local_setup.fish
+source;share/benchmark_interfaces/local_setup.sh
+source;share/benchmark_interfaces/local_setup.zsh

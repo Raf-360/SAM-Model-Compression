@@ -1,0 +1,2 @@
+run_id,model,sequence_id,image_id,width,height,expected_prompts,preparation_ms,t0_ns,t4_ns,t5_ns,sequential_cycle_ms,acknowledgment_latency_ms,successful_prompts,failed_prompts,status,error_message
+20261129_194317_075853_distilled_pytorch_01_94ca8cab,distilled_pytorch,0,161978,640,433,38,18.375658,3470321210710,3470773698551,3470774114154,452.903444,0.415603,38,0,success,

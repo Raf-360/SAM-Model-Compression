@@ -1,0 +1,3 @@
+model,repetition,sequence_id,image_id,width,height,annotation_count,encoder_ms,expected_prompts,successful_prompts,failed_prompts,frame_ms,status,decoder_total_ms,evaluation_total_ms,inference_ms
+distilled_pytorch,1,0,161978,640,433,19,3395.2731520003,38,38,0,10574.82878600058,success,5968.630991996179,855.9720510129409,9363.904143996479
+distilled_pytorch,1,1,216296,640,427,4,3013.1439590004447,8,8,0,4321.2509420009155,success,1083.6988179944456,149.81385099963518,4096.84277699489

@@ -1,0 +1,2779 @@
+{
+    "dataset": "COCO val2017",
+    "schema_version": 1,
+    "seed": 42,
+    "shuffle": true,
+    "requested_images": 10,
+    "annotation_sha256": "e8c7f7908f1d7278341fae127d0da654f102f11bd7b21d8aeefa635b8c810b6f",
+    "image_count": 10,
+    "annotation_count": 98,
+    "prompt_count": 196,
+    "skipped_images": 2,
+    "skipped_annotations": 3,
+    "prompt_types": [
+        "box",
+        "point"
+    ],
+    "selection_rules": {
+        "include_crowd": false,
+        "min_mask_area": 100.0
+    },
+    "frames": [
+        {
+            "sequence_id": 0,
+            "image_id": 161978,
+            "file_name": "000000161978.jpg",
+            "image_path": "datasets/coco/val2017/000000161978.jpg",
+            "width": 640,
+            "height": 433,
+            "annotation_count": 19,
+            "annotations": [
+                {
+                    "annotation_id": 1209699,
+                    "category_id": 1,
+                    "category_name": "person",
+                    "ground_truth_area": 2886,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                261.75,
+                                163.47,
+                                305.53,
+                                254.93
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    282.0,
+                                    186.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1218508,
+                    "category_id": 1,
+                    "category_name": "person",
+                    "ground_truth_area": 2369,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                190.42,
+                                10.23,
+                                234.70999999999998,
+                                86.62
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    203.0,
+                                    49.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1233058,
+                    "category_id": 1,
+                    "category_name": "person",
+                    "ground_truth_area": 4103,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                248.12,
+                                8.76,
+                                373.64,
+                                98.28
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    264.0,
+                                    24.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1243463,
+                    "category_id": 1,
+                    "category_name": "person",
+                    "ground_truth_area": 1130,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                398.69,
+                                10.58,
+                                446.71,
+                                56.1
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    433.0,
+                                    18.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1263202,
+                    "category_id": 1,
+                    "category_name": "person",
+                    "ground_truth_area": 597,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                450.51,
+                                307.48,
+                                495.27,
+                                337.64000000000004
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    458.0,
+                                    323.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1268802,
+                    "category_id": 1,
+                    "category_name": "person",
+                    "ground_truth_area": 5526,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                530.3,
+                                9.73,
+                                629.55,
+                                122.60000000000001
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    605.0,
+                                    101.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1276761,
+                    "category_id": 1,
+                    "category_name": "person",
+                    "ground_truth_area": 4751,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                33.08,
+                                166.39,
+                                114.82,
+                                252.01999999999998
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    70.0,
+                                    197.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1295546,
+                    "category_id": 1,
+                    "category_name": "person",
+                    "ground_truth_area": 2293,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                507.68,
+                                165.86,
+                                556.4300000000001,
+                                256.0
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    527.0,
+                                    180.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1318248,
+                    "category_id": 1,
+                    "category_name": "person",
+                    "ground_truth_area": 2624,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                179.04,
+                                297.75,
+                                230.60999999999999,
+                                372.67
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    207.0,
+                                    316.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1323796,
+                    "category_id": 1,
+                    "category_name": "person",
+                    "ground_truth_area": 1673,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                30.1,
+                                296.14,
+                                77.25,
+                                354.49
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    49.0,
+                                    332.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1473360,
+                    "category_id": 41,
+                    "category_name": "skateboard",
+                    "ground_truth_area": 523,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                163.42,
+                                363.14,
+                                240.2,
+                                382.56
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    185.0,
+                                    369.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1473617,
+                    "category_id": 41,
+                    "category_name": "skateboard",
+                    "ground_truth_area": 1319,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                274.54,
+                                372.35,
+                                424.31000000000006,
+                                407.68
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    387.0,
+                                    393.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1475044,
+                    "category_id": 41,
+                    "category_name": "skateboard",
+                    "ground_truth_area": 962,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                238.07,
+                                76.77,
+                                325.84,
+                                103.03
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    254.0,
+                                    86.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1475153,
+                    "category_id": 41,
+                    "category_name": "skateboard",
+                    "ground_truth_area": 1978,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                438.57,
+                                328.55,
+                                581.12,
+                                376.86
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    532.0,
+                                    351.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1478022,
+                    "category_id": 41,
+                    "category_name": "skateboard",
+                    "ground_truth_area": 2510,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                15.51,
+                                47.94,
+                                537.59,
+                                363.37
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    77.0,
+                                    253.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1730046,
+                    "category_id": 1,
+                    "category_name": "person",
+                    "ground_truth_area": 3323,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                422.3,
+                                165.42,
+                                472.89,
+                                281.21
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    452.0,
+                                    185.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1860615,
+                    "category_id": 41,
+                    "category_name": "skateboard",
+                    "ground_truth_area": 1049,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                542.68,
+                                107.7,
+                                625.99,
+                                149.09
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    571.0,
+                                    122.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 2003459,
+                    "category_id": 1,
+                    "category_name": "person",
+                    "ground_truth_area": 4886,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                280.42,
+                                296.62,
+                                388.97,
+                                388.87
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    348.0,
+                                    371.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 2151431,
+                    "category_id": 1,
+                    "category_name": "person",
+                    "ground_truth_area": 2538,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                550.27,
+                                294.87,
+                                626.95,
+                                367.04
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    605.0,
+                                    341.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "sequence_id": 1,
+            "image_id": 216296,
+            "file_name": "000000216296.jpg",
+            "image_path": "datasets/coco/val2017/000000216296.jpg",
+            "width": 640,
+            "height": 427,
+            "annotation_count": 4,
+            "annotations": [
+                {
+                    "annotation_id": 459171,
+                    "category_id": 1,
+                    "category_name": "person",
+                    "ground_truth_area": 11232,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                477.61,
+                                42.08,
+                                602.32,
+                                239.60000000000002
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    539.0,
+                                    104.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 493153,
+                    "category_id": 1,
+                    "category_name": "person",
+                    "ground_truth_area": 16892,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                192.87,
+                                123.78,
+                                379.98,
+                                402.04999999999995
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    272.0,
+                                    185.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 657513,
+                    "category_id": 43,
+                    "category_name": "tennis racket",
+                    "ground_truth_area": 1098,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                295.24,
+                                125.49,
+                                334.16,
+                                167.10999999999999
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    317.0,
+                                    148.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1726504,
+                    "category_id": 1,
+                    "category_name": "person",
+                    "ground_truth_area": 7667,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                289.78,
+                                0.0,
+                                379.97999999999996,
+                                160.24
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    346.0,
+                                    61.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "sequence_id": 2,
+            "image_id": 570456,
+            "file_name": "000000570456.jpg",
+            "image_path": "datasets/coco/val2017/000000570456.jpg",
+            "width": 640,
+            "height": 480,
+            "annotation_count": 10,
+            "annotations": [
+                {
+                    "annotation_id": 99812,
+                    "category_id": 63,
+                    "category_name": "couch",
+                    "ground_truth_area": 10224,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                294.59,
+                                280.29,
+                                427.46999999999997,
+                                412.14
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    350.0,
+                                    353.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 377754,
+                    "category_id": 62,
+                    "category_name": "chair",
+                    "ground_truth_area": 871,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                388.88,
+                                178.07,
+                                415.11,
+                                245.06
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    405.0,
+                                    194.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 716416,
+                    "category_id": 51,
+                    "category_name": "bowl",
+                    "ground_truth_area": 149,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                176.04,
+                                314.92,
+                                191.06,
+                                328.19
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    183.0,
+                                    321.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1136207,
+                    "category_id": 81,
+                    "category_name": "sink",
+                    "ground_truth_area": 612,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                46.47,
+                                252.54,
+                                92.72,
+                                277.89
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    74.0,
+                                    263.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1141788,
+                    "category_id": 84,
+                    "category_name": "book",
+                    "ground_truth_area": 202,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                387.04,
+                                174.51,
+                                416.82000000000005,
+                                185.82
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    402.0,
+                                    180.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1534527,
+                    "category_id": 51,
+                    "category_name": "bowl",
+                    "ground_truth_area": 433,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                119.83,
+                                268.91,
+                                152.15,
+                                286.71000000000004
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    135.0,
+                                    277.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1586722,
+                    "category_id": 62,
+                    "category_name": "chair",
+                    "ground_truth_area": 3837,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                448.89,
+                                223.9,
+                                512.64,
+                                302.75
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    482.0,
+                                    266.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1614090,
+                    "category_id": 67,
+                    "category_name": "dining table",
+                    "ground_truth_area": 8278,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                100.22,
+                                241.86,
+                                219.17000000000002,
+                                407.89
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    166.0,
+                                    325.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1936884,
+                    "category_id": 62,
+                    "category_name": "chair",
+                    "ground_truth_area": 3414,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                349.76,
+                                257.65,
+                                438.58,
+                                341.88
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    413.0,
+                                    316.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1964072,
+                    "category_id": 67,
+                    "category_name": "dining table",
+                    "ground_truth_area": 5180,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                284.75,
+                                179.23,
+                                399.0,
+                                286.78999999999996
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    335.0,
+                                    226.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "sequence_id": 3,
+            "image_id": 541291,
+            "file_name": "000000541291.jpg",
+            "image_path": "datasets/coco/val2017/000000541291.jpg",
+            "width": 640,
+            "height": 426,
+            "annotation_count": 2,
+            "annotations": [
+                {
+                    "annotation_id": 1131488,
+                    "category_id": 81,
+                    "category_name": "sink",
+                    "ground_truth_area": 24340,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                28.72,
+                                277.62,
+                                272.83000000000004,
+                                403.98
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    209.0,
+                                    334.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1644052,
+                    "category_id": 81,
+                    "category_name": "sink",
+                    "ground_truth_area": 1407,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                75.09,
+                                266.01,
+                                181.05,
+                                287.28999999999996
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    150.0,
+                                    275.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "sequence_id": 4,
+            "image_id": 113720,
+            "file_name": "000000113720.jpg",
+            "image_path": "datasets/coco/val2017/000000113720.jpg",
+            "width": 640,
+            "height": 426,
+            "annotation_count": 21,
+            "annotations": [
+                {
+                    "annotation_id": 81764,
+                    "category_id": 44,
+                    "category_name": "bottle",
+                    "ground_truth_area": 2655,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                82.18,
+                                116.48,
+                                118.10000000000001,
+                                215.68
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    99.0,
+                                    196.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 380905,
+                    "category_id": 62,
+                    "category_name": "chair",
+                    "ground_truth_area": 515,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                584.21,
+                                211.43,
+                                602.88,
+                                262.04
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    591.0,
+                                    233.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 389949,
+                    "category_id": 67,
+                    "category_name": "dining table",
+                    "ground_truth_area": 105646,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                0.96,
+                                119.5,
+                                608.84,
+                                421.05
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    150.0,
+                                    307.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 465607,
+                    "category_id": 1,
+                    "category_name": "person",
+                    "ground_truth_area": 24034,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                191.41,
+                                55.6,
+                                403.85,
+                                254.35999999999999
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    342.0,
+                                    187.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 495081,
+                    "category_id": 1,
+                    "category_name": "person",
+                    "ground_truth_area": 35366,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                365.42,
+                                18.99,
+                                591.4,
+                                319.02
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    499.0,
+                                    210.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 555206,
+                    "category_id": 1,
+                    "category_name": "person",
+                    "ground_truth_area": 19683,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                0.95,
+                                0.09,
+                                119.13000000000001,
+                                296.47999999999996
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    55.0,
+                                    51.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 674503,
+                    "category_id": 47,
+                    "category_name": "cup",
+                    "ground_truth_area": 6243,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                194.08,
+                                201.94,
+                                257.71000000000004,
+                                324.75
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    225.0,
+                                    233.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 682743,
+                    "category_id": 47,
+                    "category_name": "cup",
+                    "ground_truth_area": 2109,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                279.96,
+                                214.3,
+                                324.77,
+                                285.51
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    306.0,
+                                    252.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 689361,
+                    "category_id": 48,
+                    "category_name": "fork",
+                    "ground_truth_area": 2634,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                67.15,
+                                344.2,
+                                225.27,
+                                426.0
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    93.0,
+                                    377.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 690810,
+                    "category_id": 48,
+                    "category_name": "fork",
+                    "ground_truth_area": 143,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                211.9,
+                                81.47,
+                                261.27,
+                                124.25999999999999
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    252.0,
+                                    117.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 697535,
+                    "category_id": 49,
+                    "category_name": "knife",
+                    "ground_truth_area": 1505,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                0.0,
+                                341.43,
+                                117.65,
+                                411.53
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    51.0,
+                                    380.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1075108,
+                    "category_id": 59,
+                    "category_name": "pizza",
+                    "ground_truth_area": 16417,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                274.13,
+                                273.17,
+                                553.99,
+                                383.97
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    338.0,
+                                    313.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1075163,
+                    "category_id": 59,
+                    "category_name": "pizza",
+                    "ground_truth_area": 6158,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                62.09,
+                                215.87,
+                                195.81,
+                                269.35
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    99.0,
+                                    242.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1216123,
+                    "category_id": 1,
+                    "category_name": "person",
+                    "ground_truth_area": 2116,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                523.52,
+                                108.25,
+                                576.18,
+                                181.07999999999998
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    554.0,
+                                    131.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1263825,
+                    "category_id": 1,
+                    "category_name": "person",
+                    "ground_truth_area": 1928,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                571.63,
+                                116.18,
+                                640.0,
+                                221.02
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    591.0,
+                                    203.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1502271,
+                    "category_id": 47,
+                    "category_name": "cup",
+                    "ground_truth_area": 688,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                147.12,
+                                169.79,
+                                175.5,
+                                218.87
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    167.0,
+                                    179.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1516156,
+                    "category_id": 48,
+                    "category_name": "fork",
+                    "ground_truth_area": 354,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                397.29,
+                                278.44,
+                                492.41,
+                                288.89
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    485.0,
+                                    281.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1520908,
+                    "category_id": 49,
+                    "category_name": "knife",
+                    "ground_truth_area": 197,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                323.06,
+                                245.91,
+                                340.55,
+                                272.02
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    327.0,
+                                    250.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1570786,
+                    "category_id": 59,
+                    "category_name": "pizza",
+                    "ground_truth_area": 4402,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                98.05,
+                                324.86,
+                                222.12,
+                                382.82
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    160.0,
+                                    355.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1571433,
+                    "category_id": 59,
+                    "category_name": "pizza",
+                    "ground_truth_area": 1331,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                327.82,
+                                252.98,
+                                409.62,
+                                286.53999999999996
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    378.0,
+                                    274.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1963575,
+                    "category_id": 67,
+                    "category_name": "dining table",
+                    "ground_truth_area": 2222,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                591.17,
+                                229.98,
+                                640.0,
+                                286.13
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    617.0,
+                                    256.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "sequence_id": 5,
+            "image_id": 42070,
+            "file_name": "000000042070.jpg",
+            "image_path": "datasets/coco/val2017/000000042070.jpg",
+            "width": 640,
+            "height": 512,
+            "annotation_count": 3,
+            "annotations": [
+                {
+                    "annotation_id": 164994,
+                    "category_id": 6,
+                    "category_name": "bus",
+                    "ground_truth_area": 181464,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                108.15,
+                                18.41,
+                                576.43,
+                                456.77000000000004
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    332.0,
+                                    242.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1341618,
+                    "category_id": 3,
+                    "category_name": "car",
+                    "ground_truth_area": 124,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                551.7,
+                                309.8,
+                                578.21,
+                                315.91
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    562.0,
+                                    312.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1728146,
+                    "category_id": 1,
+                    "category_name": "person",
+                    "ground_truth_area": 523,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                0.0,
+                                306.96,
+                                30.36,
+                                363.84999999999997
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    19.0,
+                                    357.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "sequence_id": 6,
+            "image_id": 32081,
+            "file_name": "000000032081.jpg",
+            "image_path": "datasets/coco/val2017/000000032081.jpg",
+            "width": 375,
+            "height": 500,
+            "annotation_count": 2,
+            "annotations": [
+                {
+                    "annotation_id": 469488,
+                    "category_id": 1,
+                    "category_name": "person",
+                    "ground_truth_area": 20877,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                113.48,
+                                78.65,
+                                255.06,
+                                469.65999999999997
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    154.0,
+                                    225.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 657735,
+                    "category_id": 43,
+                    "category_name": "tennis racket",
+                    "ground_truth_area": 1724,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                75.24,
+                                129.52,
+                                123.55,
+                                236.39000000000001
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    88.0,
+                                    150.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "sequence_id": 7,
+            "image_id": 84241,
+            "file_name": "000000084241.jpg",
+            "image_path": "datasets/coco/val2017/000000084241.jpg",
+            "width": 640,
+            "height": 396,
+            "annotation_count": 18,
+            "annotations": [
+                {
+                    "annotation_id": 84025,
+                    "category_id": 44,
+                    "category_name": "bottle",
+                    "ground_truth_area": 956,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                434.0,
+                                38.54,
+                                455.59,
+                                99.85
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    445.0,
+                                    81.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 471845,
+                    "category_id": 1,
+                    "category_name": "person",
+                    "ground_truth_area": 36831,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                38.27,
+                                6.23,
+                                226.92000000000002,
+                                312.35
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    120.0,
+                                    159.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 490280,
+                    "category_id": 1,
+                    "category_name": "person",
+                    "ground_truth_area": 14105,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                198.89,
+                                23.16,
+                                284.51,
+                                289.42
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    236.0,
+                                    209.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 691142,
+                    "category_id": 48,
+                    "category_name": "fork",
+                    "ground_truth_area": 223,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                132.92,
+                                169.85,
+                                155.85999999999999,
+                                201.69
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    144.0,
+                                    183.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 702498,
+                    "category_id": 50,
+                    "category_name": "spoon",
+                    "ground_truth_area": 147,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                255.14,
+                                105.38,
+                                269.19,
+                                155.98
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    260.0,
+                                    120.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 711210,
+                    "category_id": 51,
+                    "category_name": "bowl",
+                    "ground_truth_area": 1031,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                305.63,
+                                171.1,
+                                353.69,
+                                200.47
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    326.0,
+                                    185.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1060097,
+                    "category_id": 56,
+                    "category_name": "broccoli",
+                    "ground_truth_area": 6627,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                470.53,
+                                280.09,
+                                621.02,
+                                342.45
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    540.0,
+                                    310.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1060153,
+                    "category_id": 56,
+                    "category_name": "broccoli",
+                    "ground_truth_area": 620,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                22.56,
+                                206.7,
+                                70.51,
+                                225.45999999999998
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    36.0,
+                                    215.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1124733,
+                    "category_id": 79,
+                    "category_name": "oven",
+                    "ground_truth_area": 17486,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                407.59,
+                                91.42,
+                                562.78,
+                                268.01
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    492.0,
+                                    147.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1559914,
+                    "category_id": 56,
+                    "category_name": "broccoli",
+                    "ground_truth_area": 968,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                0.0,
+                                185.5,
+                                42.52,
+                                219.79
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    21.0,
+                                    199.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1621792,
+                    "category_id": 67,
+                    "category_name": "dining table",
+                    "ground_truth_area": 5904,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                501.55,
+                                189.76,
+                                640.0,
+                                281.6
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    574.0,
+                                    217.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1896432,
+                    "category_id": 50,
+                    "category_name": "spoon",
+                    "ground_truth_area": 217,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                27.68,
+                                322.69,
+                                111.19,
+                                352.61
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    35.0,
+                                    327.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1898874,
+                    "category_id": 51,
+                    "category_name": "bowl",
+                    "ground_truth_area": 14960,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                464.91,
+                                277.71,
+                                629.49,
+                                390.86
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    533.0,
+                                    332.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1899414,
+                    "category_id": 51,
+                    "category_name": "bowl",
+                    "ground_truth_area": 1601,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                0.0,
+                                205.18,
+                                80.03,
+                                248.61
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    36.0,
+                                    237.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 2093850,
+                    "category_id": 44,
+                    "category_name": "bottle",
+                    "ground_truth_area": 509,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                507.23,
+                                44.65,
+                                524.7,
+                                101.94999999999999
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    514.0,
+                                    85.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 2140341,
+                    "category_id": 81,
+                    "category_name": "sink",
+                    "ground_truth_area": 581,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                178.71,
+                                186.99,
+                                208.5,
+                                212.93
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    196.0,
+                                    201.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 2156225,
+                    "category_id": 1,
+                    "category_name": "person",
+                    "ground_truth_area": 25599,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                249.94,
+                                32.91,
+                                410.4,
+                                279.77
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    344.0,
+                                    181.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 2218482,
+                    "category_id": 54,
+                    "category_name": "sandwich",
+                    "ground_truth_area": 374,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                442.05,
+                                273.75,
+                                473.79,
+                                298.73
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    460.0,
+                                    288.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "sequence_id": 8,
+            "image_id": 461405,
+            "file_name": "000000461405.jpg",
+            "image_path": "datasets/coco/val2017/000000461405.jpg",
+            "width": 640,
+            "height": 427,
+            "annotation_count": 12,
+            "annotations": [
+                {
+                    "annotation_id": 60984,
+                    "category_id": 20,
+                    "category_name": "sheep",
+                    "ground_truth_area": 5768,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                269.17,
+                                193.04,
+                                344.47,
+                                311.22
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    306.0,
+                                    247.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 61465,
+                    "category_id": 20,
+                    "category_name": "sheep",
+                    "ground_truth_area": 8066,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                108.12,
+                                188.39,
+                                240.07,
+                                310.26
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    146.0,
+                                    241.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 61649,
+                    "category_id": 20,
+                    "category_name": "sheep",
+                    "ground_truth_area": 2576,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                343.57,
+                                225.12,
+                                398.06,
+                                313.79
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    378.0,
+                                    265.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 67597,
+                    "category_id": 20,
+                    "category_name": "sheep",
+                    "ground_truth_area": 5695,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                36.03,
+                                194.4,
+                                123.56,
+                                313.79
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    79.0,
+                                    246.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 275577,
+                    "category_id": 20,
+                    "category_name": "sheep",
+                    "ground_truth_area": 3721,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                353.39,
+                                188.79,
+                                446.78,
+                                260.28
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    399.0,
+                                    229.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 275939,
+                    "category_id": 20,
+                    "category_name": "sheep",
+                    "ground_truth_area": 2847,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                416.46,
+                                216.85,
+                                461.54999999999995,
+                                299.2
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    438.0,
+                                    256.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 276219,
+                    "category_id": 20,
+                    "category_name": "sheep",
+                    "ground_truth_area": 4786,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                492.03,
+                                181.94,
+                                576.01,
+                                298.13
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    524.0,
+                                    224.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 276967,
+                    "category_id": 20,
+                    "category_name": "sheep",
+                    "ground_truth_area": 4059,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                536.95,
+                                216.95,
+                                629.1,
+                                300.69
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    591.0,
+                                    253.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 277329,
+                    "category_id": 20,
+                    "category_name": "sheep",
+                    "ground_truth_area": 3286,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                0.57,
+                                225.01,
+                                50.54,
+                                312.53
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    25.0,
+                                    259.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 277497,
+                    "category_id": 20,
+                    "category_name": "sheep",
+                    "ground_truth_area": 3232,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                579.48,
+                                187.74,
+                                640.0,
+                                298.51
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    613.0,
+                                    204.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 277627,
+                    "category_id": 20,
+                    "category_name": "sheep",
+                    "ground_truth_area": 2768,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                194.96,
+                                232.29,
+                                277.65,
+                                282.40999999999997
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    241.0,
+                                    253.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 2068363,
+                    "category_id": 20,
+                    "category_name": "sheep",
+                    "ground_truth_area": 1448,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                218.32,
+                                200.52,
+                                297.52,
+                                241.39000000000001
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    250.0,
+                                    221.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "sequence_id": 9,
+            "image_id": 156924,
+            "file_name": "000000156924.jpg",
+            "image_path": "datasets/coco/val2017/000000156924.jpg",
+            "width": 500,
+            "height": 333,
+            "annotation_count": 7,
+            "annotations": [
+                {
+                    "annotation_id": 437276,
+                    "category_id": 1,
+                    "category_name": "person",
+                    "ground_truth_area": 32970,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                178.85,
+                                89.05,
+                                468.43999999999994,
+                                330.01
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    380.0,
+                                    245.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1112832,
+                    "category_id": 75,
+                    "category_name": "remote",
+                    "ground_truth_area": 431,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                179.47,
+                                309.85,
+                                209.42,
+                                327.12
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    194.0,
+                                    318.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1582754,
+                    "category_id": 62,
+                    "category_name": "chair",
+                    "ground_truth_area": 4815,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                115.08,
+                                184.5,
+                                162.57999999999998,
+                                332.22
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    138.0,
+                                    211.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1633938,
+                    "category_id": 75,
+                    "category_name": "remote",
+                    "ground_truth_area": 341,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                33.99,
+                                156.77,
+                                66.17,
+                                177.71
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    48.0,
+                                    169.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1740785,
+                    "category_id": 1,
+                    "category_name": "person",
+                    "ground_truth_area": 25926,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                51.93,
+                                44.92,
+                                295.90999999999997,
+                                327.64000000000004
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    219.0,
+                                    160.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1972047,
+                    "category_id": 75,
+                    "category_name": "remote",
+                    "ground_truth_area": 157,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                122.26,
+                                142.47,
+                                137.42000000000002,
+                                156.63
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    131.0,
+                                    148.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                },
+                {
+                    "annotation_id": 1972241,
+                    "category_id": 75,
+                    "category_name": "remote",
+                    "ground_truth_area": 108,
+                    "prompts": {
+                        "box": {
+                            "box": [
+                                266.26,
+                                166.12,
+                                289.94,
+                                196.6
+                            ]
+                        },
+                        "point": {
+                            "points": [
+                                [
+                                    274.0,
+                                    191.0
+                                ]
+                            ],
+                            "labels": [
+                                1
+                            ]
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,3 @@
+run_id,model,sequence_id,image_id,width,height,expected_prompts,preparation_ms,t0_ns,t4_ns,t5_ns,sequential_cycle_ms,acknowledgment_latency_ms,successful_prompts,failed_prompts,status,error_message
+20261126_213237_188017_baseline_onnx_01_2347f61d,baseline_onnx,0,161978,640,433,38,28.435512,42150934070408,42169723540944,42169724843442,18790.773034,1.302498,38,0,success,
+20261126_213237_188017_baseline_onnx_01_2347f61d,baseline_onnx,1,216296,640,427,8,7.260944,42169762770292,42182205888362,42182209359779,12446.589487,3.471417,8,0,success,

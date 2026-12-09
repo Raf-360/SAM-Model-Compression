@@ -1,0 +1,2 @@
+run_id,model,sequence_id,image_id,width,height,annotation_count,expected_prompts,successful_prompts,failed_prompts,encoder_ms,decoder_total_ms,t0_ns,t1_ns,t2_ns,t3_ns,status,protocol_error,input_latency_ms,inference_latency_ms,output_latency_ms,end_to_end_latency_ms,t4_ns,evaluation_latency_ms,evaluated_end_to_end_ms
+20261129_194317_075853_distilled_pytorch_01_94ca8cab,distilled_pytorch,0,161978,640,433,19,38,38,0,52.373526,111.253939,3470321210710,3470334471366,3470531721964,3470593082704,success,,13.260656,197.250598,61.36074,271.871994,3470773698551,180.615847,452.487841

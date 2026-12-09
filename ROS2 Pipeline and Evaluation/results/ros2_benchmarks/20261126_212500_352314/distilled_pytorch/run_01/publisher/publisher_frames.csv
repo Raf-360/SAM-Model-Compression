@@ -1,0 +1,3 @@
+run_id,model,sequence_id,image_id,width,height,expected_prompts,preparation_ms,t0_ns,t4_ns,t5_ns,sequential_cycle_ms,acknowledgment_latency_ms,successful_prompts,failed_prompts,status,error_message
+20261126_212500_352314_distilled_pytorch_01_ed8c363f,distilled_pytorch,0,161978,640,433,38,27.972775,41618632591043,41627576514530,41627577573712,8944.982669,1.059182,38,0,success,
+20261126_212500_352314_distilled_pytorch_01_ed8c363f,distilled_pytorch,1,216296,640,427,8,7.024399,41627614348750,41631731046882,41631732091987,4117.743237,1.045105,8,0,success,

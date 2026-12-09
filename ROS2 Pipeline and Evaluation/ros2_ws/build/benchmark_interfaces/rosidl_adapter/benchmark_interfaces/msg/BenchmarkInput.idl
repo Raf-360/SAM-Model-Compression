@@ -1,0 +1,36 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from benchmark_interfaces/msg/BenchmarkInput.msg
+// generated code does not contain a copyright notice
+
+#include "benchmark_interfaces/msg/SegmentationPrompt.idl"
+#include "sensor_msgs/msg/Image.idl"
+
+module benchmark_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "Experiment identification")
+    struct BenchmarkInput {
+      string run_id;
+
+      string model_name;
+
+      @verbatim (language="comment", text=
+        "Frame identification")
+      uint64 sequence_id;
+
+      uint64 image_id;
+
+      @verbatim (language="comment", text=
+        "Publisher timestamp")
+      uint64 t0_ns;
+
+      @verbatim (language="comment", text=
+        "Original RGB image")
+      sensor_msgs::msg::Image image;
+
+      @verbatim (language="comment", text=
+        "All prompts associated with this image")
+      sequence<benchmark_interfaces::msg::SegmentationPrompt> prompts;
+    };
+  };
+};
