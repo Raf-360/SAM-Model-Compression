@@ -225,7 +225,8 @@ The following files are intentionally excluded:
 
 ## Contributors
 
-- Rafael T. Reyes - ROS 2 Pipeline and Evaluation
+- Rafael T. Reyes - ROS 2 Pipeline
+- Alejandro Rubio - Model performance metrics evaluation
 
 ## References
 
