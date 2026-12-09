@@ -237,3 +237,37 @@ The following files are intentionally excluded:
 - [ONNX Runtime](https://onnxruntime.ai/)
 - [PyTorch](https://pytorch.org/)
 
+
+## Qualitative Segmentation Results
+
+The following example demonstrates the segmentation performance
+of the baseline Segment Anything Model using a sample image from
+the COCO 2017 validation dataset.
+
+Both bounding-box and point prompts are evaluated on the same
+image and target object, allowing a direct visual comparison
+between the two prompting methods.
+
+### Segmentation Overlays
+
+| Original Image | Bounding-Box Prompt | Point Prompt |
+|:---:|:---:|:---:|
+| <img src="ROS2%20Pipeline%20and%20Evaluation/results/examples/original.jpg" width="250"> | <img src="ROS2%20Pipeline%20and%20Evaluation/results/examples/box_overlay.png" width="250"> | <img src="ROS2%20Pipeline%20and%20Evaluation/results/examples/point_overlay.png" width="250"> |
+
+### Predicted Segmentation Masks
+
+| Bounding-Box Mask | Point Mask |
+|:---:|:---:|
+| <img src="ROS2%20Pipeline%20and%20Evaluation/results/examples/box_mask.png" width="350"> | <img src="ROS2%20Pipeline%20and%20Evaluation/results/examples/point_mask.png" width="350"> |
+
+The colored overlays illustrate the regions identified by the
+segmentation model, while the binary masks represent the predicted
+object regions used during quantitative evaluation.
+
+This example demonstrates the qualitative behavior of the model.
+The complete numerical evaluation is available in the results
+directory.
+
+Only a representative example is included to minimize repository
+storage requirements.
+

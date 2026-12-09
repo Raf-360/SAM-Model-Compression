@@ -1,0 +1,5 @@
+Dataset: COCO val2017
+Model: Baseline PyTorch SAM
+Image ID: 1000
+Annotation ID: 1176263
+Prompt types: Bounding box and point
