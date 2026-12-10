@@ -271,3 +271,291 @@ directory.
 Only a representative example is included to minimize repository
 storage requirements.
 
+
+## Getting Started
+
+### 1. Navigate to the Project Directory
+
+After downloading and extracting the repository from GitHub, open a
+Linux terminal and navigate to the project directory.
+
+```bash
+cd ~/Downloads/SAM-Model-Compression-main
+cd "ROS2 Pipeline and Evaluation"
+```
+
+Before executing the benchmark, ensure that ROS 2, the Python
+dependencies, the COCO 2017 validation dataset, and the required
+model weights have been installed and configured.
+
+### 2. Initialize the ROS 2 Environment
+
+For NVIDIA GPU-based execution:
+
+```bash
+source scripts/setup_ros2_env.sh cuda
+```
+
+For CPU-based execution:
+
+```bash
+source scripts/setup_ros2_env.sh cpu
+```
+
+For automatic hardware detection:
+
+```bash
+source scripts/setup_ros2_env.sh
+```
+
+The setup script activates the corresponding Python virtual
+environment, sources the ROS 2 workspace, and initializes the
+necessary environment variables.
+
+### 3. Execute the ROS 2 Pipeline
+
+The following command performs a small benchmark using 10 images
+from the COCO validation dataset. This is recommended to verify
+that the pipeline is functioning correctly before performing
+a full evaluation.
+
+```bash
+python -u -m scripts.run_ros2_benchmark \
+    --config config/experiment_full.yaml \
+    --models baseline_pytorch \
+    --max-images 10 \
+    --repetitions 1 \
+    --device cuda \
+    --output results/ros2_test \
+    --ros-domain-id 42
+```
+
+The benchmark runner automatically initializes and manages the
+dataset publisher, SAM inference node, evaluation node, and
+hardware resource monitor. Individual ROS 2 nodes do not need
+to be manually launched.
+
+### 4. Command Arguments
+
+The benchmark can be customized by modifying the following
+command-line arguments.
+
+| Argument | Description |
+|---|---|
+| `python` | Executes the benchmark using the active Python environment. |
+| `-u` | Enables unbuffered output so progress is displayed immediately. |
+| `-m scripts.run_ros2_benchmark` | Executes the automated ROS 2 benchmark module. |
+| `--config` | Specifies the YAML experiment configuration file. |
+| `--models` | Specifies one or more SAM model variants to evaluate. |
+| `--max-images` | Maximum number of dataset images evaluated per model and repetition. |
+| `--repetitions` | Number of experimental runs performed for each model. |
+| `--device` | Specifies CPU or NVIDIA CUDA-based inference. |
+| `--output` | Directory where the experimental results are saved. |
+| `--ros-domain-id` | Specifies the ROS 2 communication domain used by the benchmark. |
+
+### 5. Available Model Variants
+
+The following model identifiers can be used with the
+`--models` argument.
+
+| Model Identifier | Architecture | Backend | Precision |
+|---|---|---|---|
+| `baseline_pytorch` | ViT-B | PyTorch | FP32 |
+| `baseline_onnx` | ViT-B | ONNX Runtime | FP32 |
+| `distilled_pytorch` | ViT-T | PyTorch | FP32 |
+| `quantized_onnx` | ViT-B | ONNX Runtime | Mixed BF16/FP32 |
+
+Multiple models can be evaluated sequentially by including
+their identifiers in the same command.
+
+```bash
+--models baseline_pytorch distilled_pytorch quantized_onnx
+```
+
+### 6. Dataset Size
+
+The number of images evaluated can be adjusted depending on
+the intended experiment.
+
+| Argument | Intended Use |
+|---|---|
+| `--max-images 10` | Initial functionality test |
+| `--max-images 100` | Preliminary model evaluation |
+| `--max-images 500` | Intermediate benchmark |
+| `--max-images 1000` | Extended benchmark |
+| `--max-images 5000` | Full dataset benchmark |
+
+**Note:** Although the COCO 2017 validation dataset contains
+5,000 images, the benchmark manifest contains 4,949 eligible
+images following annotation filtering.
+
+### 7. Experimental Repetitions
+
+The number of repetitions determines how many times each
+selected model is evaluated.
+
+| Argument | Intended Use |
+|---|---|
+| `--repetitions 1` | Single experimental run |
+| `--repetitions 3` | Run-to-run variability analysis |
+| `--repetitions 5` | Extended repeatability analysis |
+
+Increasing the number of repetitions provides additional
+measurements for evaluating performance consistency but
+increases the total execution time.
+
+### 8. Execution Device
+
+The inference device can be selected using the `--device`
+argument.
+
+```bash
+--device cuda
+```
+
+Executes model inference using an NVIDIA CUDA-enabled GPU.
+
+```bash
+--device cpu
+```
+
+Executes model inference using the system processor.
+
+**Note:** The mixed BF16/FP32 quantized ONNX model has not
+been validated for CPU-only execution.
+
+## Full Benchmark Execution
+
+### GPU Benchmark
+
+The following command evaluates all four available model variants
+using the full benchmark manifest.
+
+```bash
+source scripts/setup_ros2_env.sh cuda
+
+python -u -m scripts.run_ros2_benchmark \
+    --config config/experiment_full.yaml \
+    --models baseline_pytorch baseline_onnx distilled_pytorch quantized_onnx \
+    --max-images 5000 \
+    --repetitions 1 \
+    --device cuda \
+    --output results/ros2_gpu_full \
+    --ros-domain-id 42
+```
+
+### CPU Benchmark
+
+The following command evaluates the supported CPU model variants.
+
+```bash
+source scripts/setup_ros2_env.sh cpu
+
+python -u -m scripts.run_ros2_benchmark \
+    --config config/experiment_full.yaml \
+    --models baseline_pytorch baseline_onnx distilled_pytorch \
+    --max-images 5000 \
+    --repetitions 1 \
+    --device cpu \
+    --output results/ros2_cpu_full \
+    --ros-domain-id 42
+```
+
+## Benchmark Execution Process
+
+The automated ROS 2 benchmark follows the process illustrated below.
+
+```mermaid
+flowchart TD
+    A[Load Experiment Configuration] --> B[Initialize Selected Model]
+    B --> C[Start ROS 2 Nodes]
+    C --> D[Publish COCO Image and Prompts]
+    D --> E[SAM Model Inference]
+    E --> F[Evaluate Predicted Masks]
+    F --> G[Record Performance Metrics]
+    G --> H[Send Acknowledgment]
+    H --> I{Remaining Images?}
+    I -->|Yes| D
+    I -->|No| J{Remaining Models or Repetitions?}
+    J -->|Yes| B
+    J -->|No| K[Generate Comparison Results]
+```
+
+## Monitoring the ROS 2 Pipeline
+
+While the benchmark is running, a separate terminal can be
+used to inspect the active ROS 2 nodes and topics.
+
+```bash
+source /opt/ros/lyrical/setup.bash
+export ROS_DOMAIN_ID=42
+
+ros2 node list
+ros2 topic list
+```
+
+For NVIDIA GPU resource monitoring:
+
+```bash
+watch -n 1 nvidia-smi
+```
+
+## Accessing the Benchmark Results
+
+Experimental results are automatically saved to the directory
+specified by the `--output` argument. Each experiment generates
+a timestamped subdirectory to prevent previous results from
+being overwritten.
+
+To view the generated GPU benchmark directories:
+
+```bash
+ls results/ros2_gpu_full
+```
+
+To locate the model comparison files:
+
+```bash
+find results/ros2_gpu_full -name "comparison.csv"
+```
+
+To locate all generated CSV and JSON files:
+
+```bash
+find results/ros2_gpu_full -type f \
+    \( -name "*.csv" -o -name "*.json" \)
+```
+
+The generated results include:
+
+- Model comparison summaries
+- Per-frame latency measurements
+- Per-instance segmentation accuracy
+- Encoder and decoder latency
+- End-to-end pipeline latency
+- Latency percentiles
+- Processing throughput
+- Failed frames and predictions
+- CPU and GPU utilization
+- System and GPU memory consumption
+- Hardware and software metadata
+- Experiment configuration snapshots
+
+## Reproducibility Notes
+
+To ensure consistent and reproducible experimental results,
+the same dataset manifest, model weights, prompt generation
+methods, and experiment configurations should be used when
+comparing model variants.
+
+Performance measurements may vary depending on the hardware,
+operating system, GPU drivers, inference backend, and software
+versions used during evaluation.
+
+The original experiments were conducted using ROS 2 Lyrical
+on Ubuntu Linux with an NVIDIA GeForce RTX 4060 GPU.
+
+The dataset and model binaries are not included in this
+repository due to their storage requirements. These files
+must be obtained separately before executing the corresponding
+benchmark.
